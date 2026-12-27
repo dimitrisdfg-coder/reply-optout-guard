@@ -58,3 +58,6 @@ python -m pytest
 
 ## Licence
 AGPL-3.0-only, the same as Sellbird. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+## Contact
+Questions about this sample, or a similar small task: mywebgenix@gmail.com
